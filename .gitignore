@@ -1,0 +1,26 @@
+# macOS / OS metadata
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Temporary / backup files
+*.bak
+*.tmp
+*~
+
+# Arduino & PlatformIO build outputs
+build/
+.pio/
+*.elf
+*.bin
+*.hex
+*.map
+
+# IDE / Editor settings
+.vscode/
+.idea/
+*.sublime-workspace
+
+# Local portfolio & GitHub draft notes (excluded from repo)
+portfolio.txt
+github.txt
